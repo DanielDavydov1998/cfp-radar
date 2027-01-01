@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:09:26Z",
+ "generated": "2027-01-01T15:34:39Z",
  "journal_count": 618,
  "journals": [
   {
@@ -8312,7 +8312,7 @@
    "description": null,
    "source": "ieeecs",
    "first_seen": "2026-12-22T23:02:58Z",
-   "last_seen": "2026-12-31T23:09:26Z",
+   "last_seen": "2027-01-01T15:34:39Z",
    "active": true
   },
   {
@@ -8477,7 +8477,7 @@
    "description": null,
    "source": "ieeecs",
    "first_seen": "2026-12-10T23:34:41Z",
-   "last_seen": "2026-12-31T23:09:26Z",
+   "last_seen": "2027-01-01T15:34:39Z",
    "active": true
   },
   {
@@ -8687,7 +8687,7 @@
    "description": null,
    "source": "ieeecs",
    "first_seen": "2026-11-03T00:21:23Z",
-   "last_seen": "2026-12-31T23:09:26Z",
+   "last_seen": "2027-01-01T15:34:39Z",
    "active": true
   },
   {
@@ -8847,12 +8847,12 @@
    "vhb_2024": "B",
    "basket11": false,
    "title": "THCI Special on Human‑AI Co‑Creation of Realistic Media",
-   "url": "https://www.listserv.dfn.de/sympa/arc/wkwi/2026-12/msg00003.html",
+   "url": "https://www.listserv.dfn.de/sympa/arc/wkwi/2027-01/msg00003.html",
    "deadline": "2027-02-28",
    "description": null,
    "source": "wkwilist",
    "first_seen": "2026-09-12T20:23:40Z",
-   "last_seen": "2026-12-31T23:09:26Z",
+   "last_seen": "2027-01-01T15:34:39Z",
    "active": true
   },
   {
@@ -8867,7 +8867,7 @@
    "description": null,
    "source": "springer",
    "first_seen": "2026-08-31T14:32:23Z",
-   "last_seen": "2026-12-31T23:09:26Z",
+   "last_seen": "2027-01-01T15:34:39Z",
    "active": true
   },
   {
@@ -9932,7 +9932,7 @@
    "description": null,
    "source": "informs",
    "first_seen": "2026-07-21T18:19:00Z",
-   "last_seen": "2026-12-31T15:08:44Z",
+   "last_seen": "2027-01-01T15:34:39Z",
    "active": true
   },
   {
@@ -10037,7 +10037,7 @@
    "description": null,
    "source": "springer",
    "first_seen": "2026-07-07T19:53:52Z",
-   "last_seen": "2026-12-31T23:09:26Z",
+   "last_seen": "2027-01-01T15:34:39Z",
    "active": true
   },
   {
